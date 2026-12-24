@@ -8,6 +8,8 @@
   <a href="mailto:lalwanimanish12@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email_me-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
+<img align="right" width="150" alt="Manish Kumar Lalwani" src="images/manish.jpg">
+
 I'm a data platform engineer in **Mumbai** with 3 years in financial services. By day I build data platforms on
 **Snowflake** and **Databricks** for asset management and lending: medallion architectures, incremental ELT,
 regulatory reporting, and the data quality that keeps all of it honest. In my own time I build **local-first** tools
