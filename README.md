@@ -38,18 +38,18 @@ nobody has to think about it again.
 
 | Role | Where | What I work on |
 |---|---|---|
-| **Data Platform Engineer** · 2026–now | Asset management, Mumbai | Silver-layer financial datasets on Snowflake (17 Dynamic Tables over market data feeds), benchmark-reporting automation in Python, Streamlit analytics apps |
+| **Data Platform Engineer** · 2026–now | **Shriram Asset Management**, Mumbai | Silver-layer financial datasets on Snowflake (17 Dynamic Tables over market data feeds), benchmark-reporting automation in Python, and **Manthan** (*data_central*), a Streamlit-in-Snowflake market breadth and factor analytics app, plus a distribution dashboard |
 | **Data Platform Engineer** · 2024–2026 | [Piramal Finance](https://www.piramalfinance.com) | Architected *Finance Central*, a medallion-architecture platform over 7 LMS and 2 LOS systems for Finance & Risk; unit-economics framework (ROI, NPV, IRR); *ArthaAmrita*, a loan-portfolio simulation platform for leadership; regulatory reporting re-engineering |
 
 ---
 
-### 🛠️ Personal projects
+### 🛠️ Projects
 
 | Project | What it does | Built with |
 |---|---|---|
 | 🧠 **Personal OS** | A local-first operating system for my life: notes with a knowledge graph, an encrypted document vault with OCR search, tasks, goals and habits, trip planning with fair expense splitting, and a personal finance hub, behind one global search. ~250 automated tests. | FastAPI · PostgreSQL · React · TypeScript |
 | 💸 **Finance Intelligence** | Reads my bank statements (CSV, Excel, even scanned PDFs), categorises spending, spots transfers and subscriptions, and tracks net worth across currencies. Nothing is imported until I review it. | FastAPI · PostgreSQL · pandas · PyMuPDF · React |
-| 📊 **Manthan** | Market breadth and factor analytics for Indian equities, as Streamlit in Snowflake: breadth bands, factor performance and correlations, overlapping factor weights, volatility and drawdowns. | Snowflake · Streamlit · Python |
+| 📊 **Manthan** (*data_central*) | Built at Shriram AMC: market breadth and factor analytics for Indian equities, as Streamlit in Snowflake. Breadth bands, factor performance and correlations, overlapping factor weights, volatility and drawdowns. | Snowflake · Streamlit · Python |
 | 🚌 [**cityflo-takehome**](https://github.com/manishlalwani0410/cityflo-takehome) | From only the GPS data a server had at a cut-off, decides whether to tell riders their bus is late, with every rule justified in a decision record. | Python |
 
 <sub>Personal OS, Finance Intelligence and Manthan are private repositories; happy to walk through them on a call.</sub>
