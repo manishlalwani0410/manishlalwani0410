@@ -24,7 +24,7 @@ nobody has to think about it again.
 
 ### 📈 Impact
 
-| | |
+| Result | How |
 |---|---|
 | ⚡ **6 days → under 2 hours** | Re-engineered RBI DNBS 01–14 regulatory reporting from legacy PL/SQL to Snowflake ELT over 50M+ transactions |
 | 🔁 **100+ workflows automated** | Incremental ELT on Snowflake Tasks/Streams and Databricks across 10+ source systems, saving 200+ hours a month |
