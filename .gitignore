@@ -1,0 +1,7 @@
+# Private: never publish the resume source (phone number, employer details)
+resume.tex
+*.pdf
+*.aux
+*.log
+*.out
+
