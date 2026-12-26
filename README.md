@@ -107,7 +107,7 @@
 | ![open](https://img.shields.io/badge/open-238636?style=flat-square) | [**apache/airflow #79891**](https://github.com/apache/airflow/pull/79891): fix Snowflake provider docstrings that don't match operator signatures |
 | ![open](https://img.shields.io/badge/open-238636?style=flat-square) | [**apache/airflow #79892**](https://github.com/apache/airflow/pull/79892): fix Databricks hook docstrings that don't match method signatures |
 | ![merged](https://img.shields.io/badge/merged-8957E5?style=flat-square) | [**Sudhan-io/Caelus #14**](https://github.com/Sudhan-io/Caelus/pull/14): update CONTRIBUTING (clone URL, desktop prerequisites, tests) |
-| ![open](https://img.shields.io/badge/open-238636?style=flat-square) | [**Sudhan-io/Caelus #16**](https://github.com/Sudhan-io/Caelus/pull/16): align onboarding model fallback, add ARIA step and alert roles |
+| ![merged](https://img.shields.io/badge/merged-8957E5?style=flat-square) | [**Sudhan-io/Caelus #16**](https://github.com/Sudhan-io/Caelus/pull/16): align onboarding model fallback, add ARIA step and alert roles |
 
 ---
 
