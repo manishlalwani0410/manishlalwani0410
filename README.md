@@ -131,6 +131,8 @@ I write poems in English and Hindi, mostly about the conversations we have with 
 > *Yesterday, I met Death,*
 > *but she was nothing like the stories told.*
 
+> *Agar main gira nahi hota, toh main utha na hota.*
+
 More at [**@takenbypoet**](https://www.instagram.com/takenbypoet/)
 
 ---
