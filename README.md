@@ -128,7 +128,8 @@ I write poems in English and Hindi, mostly about the conversations we have with 
 > *My mind is a room with too many chairs,*
 > *some still warm from thoughts that overstayed.*
 
-> *Agar main gira nahi hota, toh main utha na hota.*
+> *Yesterday, I met Death,*
+> *but she was nothing like the stories told.*
 
 More at [**@takenbypoet**](https://www.instagram.com/takenbypoet/)
 
