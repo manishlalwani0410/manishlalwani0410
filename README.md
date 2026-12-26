@@ -2,13 +2,14 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1C2A12,100:C6F432&height=200&section=header&text=Manish%20Kumar%20Lalwani&fontColor=ffffff&fontSize=48&fontAlignY=34&desc=Data%20Platform%20Engineer%20%E2%80%A2%20Snowflake%20%E2%80%A2%20Databricks%20%E2%80%A2%20Python&descAlignY=54&descSize=18" width="100%" alt="Manish Kumar Lalwani, Data Platform Engineer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1000&color=C6F432&center=true&vCenter=true&width=700&lines=Data+Platform+Engineer+%40+Shriram+AMC;Snowflake+%7C+Databricks+%7C+Python+%7C+SQL+%7C+PySpark;6-day+reports+%E2%86%92+2-hour+pipelines;Contributing+to+Apache+Airflow" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1000&color=C6F432&center=true&vCenter=true&width=700&lines=Data+Platform+Engineer+%40+Shriram+AMC;Snowflake+%7C+Databricks+%7C+Python+%7C+SQL+%7C+PySpark;6-day+reports+%E2%86%92+2-hour+pipelines;Contributing+to+Apache+open+source;Poet+on+weekends+%40takenbypoet" alt="Typing SVG" />
 
 <br/>
 
 <a href="https://manishlalwani0410.github.io"><img src="https://img.shields.io/badge/Portfolio-C6F432?style=for-the-badge&logo=githubpages&logoColor=black" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/manish-kumar-lalwani-291a031b8/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:lalwanimanish12@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.instagram.com/takenbypoet/"><img src="https://img.shields.io/badge/@takenbypoet-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram, @takenbypoet" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=manishlalwani0410&label=Profile%20Views&color=8ab61f&style=flat-square" alt="profile views" />
 
@@ -26,7 +27,9 @@
 
 🧠 In my own time I build **local-first** tools: my notes, documents, money and plans stay on my machine
 
-🌱 Contributing to **Apache Airflow**'s Snowflake and Databricks providers, working towards **GSoC**
+🌱 Contributing to **Apache Airflow, Iceberg and Hudi**, working towards **GSoC**
+
+✍️ Off the clock I write poems in English and Hindi as **[@takenbypoet](https://www.instagram.com/takenbypoet/)**
 
 🎓 **SVNIT Surat** · B.Tech, Electronics & Communication · 2020–2024
 
@@ -89,8 +92,8 @@
 
 | Project | What It Does | Stack | Links |
 |:--|:--|:--|:--|
-| **📈 mf-analytics** | Indian mutual-fund analytics on public AMFI data. Parses AMFI's daily NAV file for all ~14.5k schemes (by header name, AMC and category carried onto every row) and loads it idempotently into DuckDB, with CI on 3 Python versions. dbt models, fund metrics and a Streamlit dashboard are next. | `Python` `DuckDB` `pytest` `GitHub Actions` | [Code](https://github.com/manishlalwani0410/mf-analytics) |
-| **🧠 Personal OS** | Local-first OS for my life: notes with a knowledge graph, an AES-256-GCM encrypted document vault with OCR search, tasks, goals and habits, trip expense splitting and a finance hub behind one global search. 50+ tables, 250+ tests. | `FastAPI` `PostgreSQL` `React` `TypeScript` | Private · demo on request |
+| **📈 mf-analytics** | Indian mutual-fund analytics on public AMFI data. Parses AMFI's daily NAV file for every scheme (by header name, AMC and category carried onto every row) and loads it idempotently into DuckDB, with CI across Python versions. | `Python` `DuckDB` `pytest` `GitHub Actions` | [Code](https://github.com/manishlalwani0410/mf-analytics) |
+| **🧠 Personal OS** | Local-first OS for my life: notes with a knowledge graph, an AES-256-GCM encrypted document vault with OCR search, tasks, goals and habits, trip expense splitting and a finance hub behind one global search. Tested end to end. | `FastAPI` `PostgreSQL` `React` `TypeScript` | Private · demo on request |
 | **💸 Finance Intelligence** | Reads bank statements (CSV, Excel, even scanned PDFs), categorises spending, detects transfers and subscriptions, and tracks multi-currency net worth. | `FastAPI` `pandas` `PyMuPDF` `React` | Private |
 | **📊 Manthan** (*data_central*) | Built at Shriram AMC: a data portal with reports, scheduled mail, dashboards, role-based access, a Snowflake data dictionary, and market breadth and factor analytics. | `Snowflake` `Streamlit` `Docker` | Private |
 | **📈 Peer Portfolio Analytics** | Built at Shriram AMC: reconstructs peer funds' implied portfolios (equity, futures, debt, foreign) and runs Barra factor-risk tracking-error optimisation, plus rolling alpha, hit rates, up/down capture, Sharpe, beta and drawdowns across fund categories. | `Python` `pandas` `NumPy` `BarraOne` `Plotly` | Internal |
@@ -103,12 +106,31 @@
 
 ### 🌱 Open Source
 
-| Status | Pull request |
-|:--:|:--|
-| ![open](https://img.shields.io/badge/open-238636?style=flat-square) | [**apache/airflow #79891**](https://github.com/apache/airflow/pull/79891): fix Snowflake provider docstrings that don't match operator signatures |
-| ![open](https://img.shields.io/badge/open-238636?style=flat-square) | [**apache/airflow #79892**](https://github.com/apache/airflow/pull/79892): fix Databricks hook docstrings that don't match method signatures |
-| ![merged](https://img.shields.io/badge/merged-8957E5?style=flat-square) | [**Sudhan-io/Caelus #14**](https://github.com/Sudhan-io/Caelus/pull/14): update CONTRIBUTING (clone URL, desktop prerequisites, tests) |
-| ![merged](https://img.shields.io/badge/merged-8957E5?style=flat-square) | [**Sudhan-io/Caelus #16**](https://github.com/Sudhan-io/Caelus/pull/16): align onboarding model fallback, add ARIA step and alert roles |
+Pull requests and code reviews in the data tools I use at work, working towards **GSoC** with Apache Airflow:
+
+- **Apache Airflow**: Snowflake, Databricks, dbt Cloud, Spark and SQL providers
+- **Apache Iceberg** (PyIceberg): expressions, schema evolution and IO
+- **Apache Hudi** (hudi-rs): core, in Rust
+- **Apache DataFusion** and **Apache Hamilton**: code reviews, tested locally
+- **Caelus**, **ffn**, **feature-engine** and more
+
+👉 [**Every PR, live on GitHub**](https://github.com/search?q=author%3Amanishlalwani0410+is%3Apr+-user%3Amanishlalwani0410&type=pullrequests&s=created&o=desc)
+
+---
+
+## ✍️ Off the Clock
+
+I write poems in English and Hindi, mostly about the conversations we have with ourselves. A few lines:
+
+> *I dress like I have answers.*
+> *Truth is, some days I button confidence over confusion.*
+
+> *My mind is a room with too many chairs,*
+> *some still warm from thoughts that overstayed.*
+
+> *Agar main gira nahi hota, toh main utha na hota.*
+
+More at [**@takenbypoet**](https://www.instagram.com/takenbypoet/)
 
 ---
 
@@ -150,10 +172,11 @@
 <a href="https://manishlalwani0410.github.io"><img src="https://img.shields.io/badge/Portfolio-C6F432?style=for-the-badge&logo=githubpages&logoColor=black" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/manish-kumar-lalwani-291a031b8/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:lalwanimanish12@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.instagram.com/takenbypoet/"><img src="https://img.shields.io/badge/@takenbypoet-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram, @takenbypoet" /></a>
 
 <br/><br/>
 
-<i>"Dashboards are only as good as the pipelines underneath them."</i>
+<i>"I build the way I write: in pieces and patterns. Small, consistent, quietly there."</i>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C6F432,50:1C2A12,100:0D1117&height=120&section=footer" width="100%" alt="" />
 
