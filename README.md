@@ -126,19 +126,9 @@
 
 ---
 
-## 📅 Contribution Activity
+## 🐍 Contribution Activity
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green.svg" />
-  <img src="profile-3d-contrib/profile-night-green.svg" alt="3D contribution calendar" width="100%" />
-</picture>
-
-<sub>Contribution calendar in 3D, rebuilt daily by a GitHub Action in this repo.</sub>
-
-<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manishlalwani0410/manishlalwani0410/output/snake-dark.svg" />
@@ -146,7 +136,7 @@
   <img alt="Snake eating the contribution grid" src="https://raw.githubusercontent.com/manishlalwani0410/manishlalwani0410/output/snake.svg" width="100%" />
 </picture>
 
-<sub>🐍 …and a snake eating it.</sub>
+<sub>A snake eats my contribution grid. It's redrawn every day by a GitHub Action in this repo.</sub>
 
 </div>
 
