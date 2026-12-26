@@ -130,15 +130,23 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=manishlalwani0410&bg_color=0D1117&color=C6F432&line=38BDF8&point=C6F432&area=true&area_color=C6F432&hide_border=true&custom_title=Contribution%20Graph" alt="Activity graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green.svg" />
+  <img src="profile-3d-contrib/profile-night-green.svg" alt="3D contribution calendar" width="100%" />
+</picture>
 
-### 🐍 Watch the Snake Eat My Contributions
+<sub>Contribution calendar in 3D, rebuilt daily by a GitHub Action in this repo.</sub>
+
+<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manishlalwani0410/manishlalwani0410/output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/manishlalwani0410/manishlalwani0410/output/snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/manishlalwani0410/manishlalwani0410/output/snake.svg" />
+  <img alt="Snake eating the contribution grid" src="https://raw.githubusercontent.com/manishlalwani0410/manishlalwani0410/output/snake.svg" width="100%" />
 </picture>
+
+<sub>🐍 …and a snake eating it.</sub>
 
 </div>
 
