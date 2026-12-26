@@ -1,81 +1,159 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1C2A12,100:C6F432&height=200&section=header&text=Manish%20Kumar%20Lalwani&fontColor=ffffff&fontSize=48&fontAlignY=34&desc=Data%20Platform%20Engineer%20%E2%80%A2%20Snowflake%20%E2%80%A2%20Databricks%20%E2%80%A2%20Python&descAlignY=54&descSize=18" width="100%" alt="Manish Kumar Lalwani, Data Platform Engineer" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1000&color=C6F432&center=true&vCenter=true&width=700&lines=Data+Platform+Engineer+%40+Shriram+AMC;Snowflake+%7C+Databricks+%7C+Python+%7C+SQL+%7C+PySpark;6-day+reports+%E2%86%92+2-hour+pipelines;Contributing+to+Apache+Airflow" alt="Typing SVG" />
+
+<br/>
+
+<a href="https://manishlalwani0410.github.io"><img src="https://img.shields.io/badge/Portfolio-C6F432?style=for-the-badge&logo=githubpages&logoColor=black" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/manish-kumar-lalwani-291a031b8/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:lalwanimanish12@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<img src="https://komarev.com/ghpvc/?username=manishlalwani0410&label=Profile%20Views&color=8ab61f&style=flat-square" alt="profile views" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+🏢 **Data Platform Engineer @ Shriram Asset Management**, Mumbai: Silver-layer financial datasets on Snowflake and **Manthan** (*data_central*), our internal data portal
+
+🏦 Previously **Piramal Finance** (2024–2026): architected *Finance Central*, a medallion platform over 9 lending systems
+
+⚡ I like the unglamorous part, where a **6-day regulatory report becomes a 2-hour pipeline** and nobody has to think about it again
+
+🧠 In my own time I build **local-first** tools: my notes, documents, money and plans stay on my machine
+
+🌱 Contributing to **Apache Airflow**'s Snowflake and Databricks providers, working towards **GSoC**
+
+🎓 **SVNIT Surat** · B.Tech, Electronics & Communication · 2020–2024
+
+💬 Ask me about **Snowflake, Databricks, ELT, data quality or Streamlit**
+
+🌐 More of my work → **[manishlalwani0410.github.io](https://manishlalwani0410.github.io)**
+
+---
+
+## 📈 Impact
+
+<div align="center">
+
+| ⚡ 6 days → under 2 h | 🔁 100+ workflows | 🚀 75% faster · 40% cheaper | 🛡️ 60% fewer incidents |
+|:--:|:--:|:--:|:--:|
+| RBI DNBS 01–14 reporting moved from PL/SQL to Snowflake ELT over 50M+ transactions | Incremental ELT on Snowflake Tasks/Streams and Databricks, saving 200+ hours a month | 50+ Snowflake stored procedures and UDFs optimised | Data quality and observability framework with 99.5% uptime |
+
+</div>
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,java,ts,js,bash&theme=dark" alt="Languages" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark" />
+
+**Data Platforms**
+
+<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" alt="Snowflake" />
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
+<img src="https://img.shields.io/badge/Delta_Lake-003366?style=for-the-badge&logo=delta&logoColor=white" alt="Delta Lake" />
+<img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Airflow" />
+<img src="https://skillicons.dev/icons?i=postgres,aws&theme=dark" alt="PostgreSQL, AWS" />
+
+**Apps, AI & Automation**
+
+<img src="https://skillicons.dev/icons?i=fastapi,react,docker&theme=dark" alt="FastAPI, React, Docker" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+<img src="https://img.shields.io/badge/Snowflake_Cortex-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" alt="Snowflake Cortex" />
+<img src="https://img.shields.io/badge/LangChain_·_RAG-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain, RAG" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,powershell&theme=dark" alt="Tools" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+| Project | What It Does | Stack | Links |
+|:--|:--|:--|:--|
+| **🧠 Personal OS** | Local-first OS for my life: notes with a knowledge graph, an AES-256-GCM encrypted document vault with OCR search, tasks, goals and habits, trip expense splitting and a finance hub behind one global search. 50+ tables, 250+ tests. | `FastAPI` `PostgreSQL` `React` `TypeScript` | Private · demo on request |
+| **💸 Finance Intelligence** | Reads bank statements (CSV, Excel, even scanned PDFs), categorises spending, detects transfers and subscriptions, and tracks multi-currency net worth. | `FastAPI` `pandas` `PyMuPDF` `React` | Private |
+| **📊 Manthan** (*data_central*) | Built at Shriram AMC: a data portal with reports, scheduled mail, dashboards, role-based access, a Snowflake data dictionary, and market breadth and factor analytics. | `Snowflake` `Streamlit` `Docker` | Private |
+| **🏦 Finance Central & ArthaAmrita** | Built at Piramal Finance: a medallion data platform over 9 lending systems and a loan-portfolio simulator for leadership. | `Snowflake` `Python` `Streamlit` | Internal |
+| **🚌 cityflo-takehome** | From only the GPS data a server had at a cut-off, decides whether to tell riders their bus is late, with every rule justified. | `Python` | [Code](https://github.com/manishlalwani0410/cityflo-takehome) |
+| **🌐 Portfolio** | This profile, as a hand-built site. | `HTML` `CSS` `JS` | [Live](https://manishlalwani0410.github.io) · [Code](https://github.com/manishlalwani0410/manishlalwani0410.github.io) |
+
+</div>
+
+### 🌱 Open Source
+
+| Status | Pull request |
+|:--:|:--|
+| ![open](https://img.shields.io/badge/open-238636?style=flat-square) | [**apache/airflow #79891**](https://github.com/apache/airflow/pull/79891): fix Snowflake provider docstrings that don't match operator signatures |
+| ![open](https://img.shields.io/badge/open-238636?style=flat-square) | [**apache/airflow #79892**](https://github.com/apache/airflow/pull/79892): fix Databricks hook docstrings that don't match method signatures |
+| ![merged](https://img.shields.io/badge/merged-8957E5?style=flat-square) | [**Sudhan-io/Caelus #14**](https://github.com/Sudhan-io/Caelus/pull/14): update CONTRIBUTING (clone URL, desktop prerequisites, tests) |
+| ![open](https://img.shields.io/badge/open-238636?style=flat-square) | [**Sudhan-io/Caelus #16**](https://github.com/Sudhan-io/Caelus/pull/16): align onboarding model fallback, add ARIA step and alert roles |
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=manishlalwani0410&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=C6F432&icon_color=38BDF8&text_color=C9D1D9&ring_color=C6F432&cache_seconds=86400" alt="GitHub stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=manishlalwani0410&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=C6F432&text_color=C9D1D9&cache_seconds=86400" alt="Top languages" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com/?user=manishlalwani0410&hide_border=true&background=0D1117&border=30363D&stroke=30363D&ring=C6F432&fire=38BDF8&currStreakNum=C9D1D9&currStreakLabel=C6F432&sideNums=C9D1D9&sideLabels=38BDF8&dates=8B949E&date_format=j%20M%5B%20Y%5D&card_width=500" alt="GitHub streak" />
+
+</div>
+
+---
+
+## 📅 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=manishlalwani0410&bg_color=0D1117&color=C6F432&line=38BDF8&point=C6F432&area=true&area_color=C6F432&hide_border=true&custom_title=Contribution%20Graph" alt="Activity graph" />
+
+### 🐍 Watch the Snake Eat My Contributions
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.svg">
-  <img alt="Manish Kumar Lalwani, data platform engineer: Snowflake, Databricks, Python. I turn messy financial data into pipelines people can trust." src="images/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manishlalwani0410/manishlalwani0410/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/manishlalwani0410/manishlalwani0410/output/snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/manishlalwani0410/manishlalwani0410/output/snake.svg" />
 </picture>
 
-<p>
-  <a href="https://www.linkedin.com/in/manish-kumar-lalwani-291a031b8/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:lalwanimanish12@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email_me-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</p>
-
-I'm a data platform engineer in **Mumbai** with 3 years in financial services. By day I build data platforms on
-**Snowflake** and **Databricks** for asset management and lending: medallion architectures, incremental ELT,
-regulatory reporting, and the data quality that keeps all of it honest. In my own time I build **local-first** tools
-for my own life: my notes, documents, money and plans stay on my machine.
-
-**Data, finance and automation.** I like the unglamorous part, where a 6-day report becomes a 2-hour pipeline and
-nobody has to think about it again.
-
-**SVNIT Surat** · B.Tech, Electronics & Communication · 2020–2024
+</div>
 
 ---
 
-### 📈 Impact
+<div align="center">
 
-| Result | How |
-|---|---|
-| ⚡ **6 days → under 2 hours** | Re-engineered RBI DNBS 01–14 regulatory reporting from legacy PL/SQL to Snowflake ELT over 50M+ transactions |
-| 🔁 **100+ workflows automated** | Incremental ELT on Snowflake Tasks/Streams and Databricks across 10+ source systems, saving 200+ hours a month |
-| 🚀 **75% faster, 40% cheaper** | Optimised 50+ Snowflake stored procedures and UDFs |
-| 🛡️ **60% fewer data incidents** | Built a data quality and observability framework (validation, anomaly detection, SLAs) with 99.5% pipeline uptime |
-| 🤖 **Hours → minutes** | An LLM agent that reads pipeline failure logs and classifies root causes (resource issues, schema drift, type changes) |
+### 🤝 Let's Build Something Reliable
 
----
+<a href="https://manishlalwani0410.github.io"><img src="https://img.shields.io/badge/Portfolio-C6F432?style=for-the-badge&logo=githubpages&logoColor=black" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/manish-kumar-lalwani-291a031b8/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:lalwanimanish12@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-### 🧭 Experience
+<br/><br/>
 
-| Role | Where | What I work on |
-|---|---|---|
-| **Data Platform Engineer** · 2026–now | **Shriram Asset Management**, Mumbai | Silver-layer financial datasets on Snowflake (17 Dynamic Tables over market data feeds), benchmark-reporting automation in Python, and **Manthan** (*data_central*), a Streamlit-in-Snowflake market breadth and factor analytics app, plus a distribution dashboard |
-| **Data Platform Engineer** · 2024–2026 | [Piramal Finance](https://www.piramalfinance.com) | Architected *Finance Central*, a medallion-architecture platform over 7 LMS and 2 LOS systems for Finance & Risk; unit-economics framework (ROI, NPV, IRR); *ArthaAmrita*, a loan-portfolio simulation platform for leadership; regulatory reporting re-engineering |
+<i>"Dashboards are only as good as the pipelines underneath them."</i>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C6F432,50:1C2A12,100:0D1117&height=120&section=footer" width="100%" alt="" />
 
-### 🛠️ Projects
-
-| Project | What it does | Built with |
-|---|---|---|
-| 🧠 **Personal OS** | A local-first operating system for my life: notes with a knowledge graph, an encrypted document vault with OCR search, tasks, goals and habits, trip planning with fair expense splitting, and a personal finance hub, behind one global search. ~250 automated tests. | FastAPI · PostgreSQL · React · TypeScript |
-| 💸 **Finance Intelligence** | Reads my bank statements (CSV, Excel, even scanned PDFs), categorises spending, spots transfers and subscriptions, and tracks net worth across currencies. Nothing is imported until I review it. | FastAPI · PostgreSQL · pandas · PyMuPDF · React |
-| 📊 **Manthan** (*data_central*) | Built at Shriram AMC: market breadth and factor analytics for Indian equities, as Streamlit in Snowflake. Breadth bands, factor performance and correlations, overlapping factor weights, volatility and drawdowns. | Snowflake · Streamlit · Python |
-| 🚌 [**cityflo-takehome**](https://github.com/manishlalwani0410/cityflo-takehome) | From only the GPS data a server had at a cut-off, decides whether to tell riders their bus is late, with every rule justified in a decision record. | Python |
-
-<sub>Personal OS, Finance Intelligence and Manthan are private repositories; happy to walk through them on a call.</sub>
-
----
-
-### 🧰 Toolbox
-
-<p>
-  <img alt="Snowflake" src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white">
-  <img alt="Databricks" src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white">
-  <img alt="PySpark" src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white">
-  <img alt="AWS" src="https://img.shields.io/badge/AWS_Glue_·_Lambda_·_S3-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
-  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
-  <img alt="LangChain" src="https://img.shields.io/badge/LangChain_·_RAG-1C3C3C?style=flat-square&logo=langchain&logoColor=white">
-  <img alt="Snowflake Cortex" src="https://img.shields.io/badge/Snowflake_Cortex-29B5E8?style=flat-square&logo=snowflake&logoColor=white">
-  <img alt="n8n" src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white">
-  <img alt="Power BI" src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black">
-</p>
-
----
-
-### 🤝 Let's talk
-
-Building a data platform, untangling a reporting pipeline, or just want to compare notes on Snowflake?
-**[Say hi on LinkedIn →](https://www.linkedin.com/in/manish-kumar-lalwani-291a031b8/)**
+</div>
