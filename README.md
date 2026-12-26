@@ -89,6 +89,7 @@
 
 | Project | What It Does | Stack | Links |
 |:--|:--|:--|:--|
+| **📈 mf-analytics** | Indian mutual-fund analytics on public AMFI data. Parses AMFI's daily NAV file for all ~14.5k schemes (by header name, AMC and category carried onto every row) and loads it idempotently into DuckDB, with CI on 3 Python versions. dbt models, fund metrics and a Streamlit dashboard are next. | `Python` `DuckDB` `pytest` `GitHub Actions` | [Code](https://github.com/manishlalwani0410/mf-analytics) |
 | **🧠 Personal OS** | Local-first OS for my life: notes with a knowledge graph, an AES-256-GCM encrypted document vault with OCR search, tasks, goals and habits, trip expense splitting and a finance hub behind one global search. 50+ tables, 250+ tests. | `FastAPI` `PostgreSQL` `React` `TypeScript` | Private · demo on request |
 | **💸 Finance Intelligence** | Reads bank statements (CSV, Excel, even scanned PDFs), categorises spending, detects transfers and subscriptions, and tracks multi-currency net worth. | `FastAPI` `pandas` `PyMuPDF` `React` | Private |
 | **📊 Manthan** (*data_central*) | Built at Shriram AMC: a data portal with reports, scheduled mail, dashboards, role-based access, a Snowflake data dictionary, and market breadth and factor analytics. | `Snowflake` `Streamlit` `Docker` | Private |
