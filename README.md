@@ -31,6 +31,8 @@
 
 ✍️ Off the clock I write poems in English and Hindi as **[@takenbypoet](https://www.instagram.com/takenbypoet/)**
 
+📝 I also write about data engineering and open source on my **[blog](https://manishlalwani0410.github.io/blog/)**
+
 🎓 **SVNIT Surat** · B.Tech, Electronics & Communication · 2020–2024
 
 💬 Ask me about **Snowflake, Databricks, ELT, data quality or Streamlit**
